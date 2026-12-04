@@ -1,0 +1,14 @@
+{% extends 'devices/base.html' %}
+
+{% block title %}Overview | NetPulse{% endblock %}
+
+{% block content %}
+<h1>Network Overview</h1>
+<section class="cards">
+  <div class="card"><span class="card-label">Total devices</span><span class="card-value">{{ total_devices }}</span></div>
+  <div class="card"><span class="card-label">Online</span><span class="card-value">{{ online_devices }}</span></div>
+  <div class="card"><span class="card-label">Offline</span><span class="card-value">{{ offline_devices }}</span></div>
+  <div class="card"><span class="card-label">Locations</span><span class="card-value">{{ locations }}</span></div>
+</section>
+<p><a class="button" href="{% url 'device_list' %}">View inventory</a></p>
+{% endblock %}
